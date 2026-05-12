@@ -31,3 +31,25 @@ Emotions used:
 - Happy
 - Sad
 - Surprise
+
+- ## Training Information
+
+The model was trained using EfficientNetB4 on the Human Face Emotions dataset.
+
+Dataset Distribution Used During Training:
+- Angry: 8119 images
+- Fear: 7786 images
+- Happy: 14752 images
+- Sad: 10043 images
+- Suprise: 6582 images
+
+Training Accuracy:
+- Around 80% validation accuracy achieved.
+
+Input Image Size:
+- 224 × 224 × 3
+
+Frameworks Used:
+- TensorFlow
+- OpenCV
+- NumPy
