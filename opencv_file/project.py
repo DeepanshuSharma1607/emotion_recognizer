@@ -42,7 +42,7 @@ def video_capture(model,emotion_labels):
 
             emotion = emotion_labels[np.argmax(pred)]
 
-            if emotion == 'Sad' and confidence < 50:
+            if emotion == 'Sad' and confidence < 70:
                 emotion = 'Neutral'
 
             cv2.putText(mirror,emotion,(x,y-10),
