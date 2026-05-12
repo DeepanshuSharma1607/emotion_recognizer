@@ -13,3 +13,21 @@ After downloading, place:
 emotion_detector.keras
 
 inside the project folder.
+
+## Dataset
+
+Dataset used for training:
+
+Human Face Emotions Dataset
+
+Source:
+https://www.kaggle.com/datasets/samithsachidanandan/human-face-emotions
+
+The dataset contains facial emotion images used to train the EfficientNetB4 emotion recognition model.
+
+Emotions used:
+- Angry
+- Fear
+- Happy
+- Sad
+- Surprise
